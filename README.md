@@ -11,7 +11,7 @@ One self-contained page with seven views (keys 1–7, or link straight to one wi
 - **Slides**: the volunteer deck, auto-advancing
 - **How It's Built**: animated architecture, event flow, RAG pipeline, safety measures, tech stack and design diagrams
 - **Built By**: the project team
-- **QR Code**: a large QR code to open this showcase on a phone
+- **QR Code**: two QR codes, one to open this showcase on a phone and one for the visitor feedback form
 
 If nobody touches the page for 75 seconds, it starts an auto tour of the views. Any touch stops it.
 
