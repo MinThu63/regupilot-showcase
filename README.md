@@ -4,14 +4,14 @@ Interactive showcase of ReguPilot: 7 AI agents automating regulatory compliance,
 
 **Live:** https://minthu63.github.io/regupilot-showcase/
 
-One self-contained page with seven views (keys 1–7):
+One self-contained page with seven views (keys 1–7, or link straight to one with `#video`, `#arch`, `#slides`, `#tech`, `#team`, `#qr`):
 - **Live + Video**: the agent simulation beside the solution video
 - **Video**: the solution video, full size
 - **Agents**: the agent simulation only
 - **Slides**: the volunteer deck, auto-advancing
-- **Impact**: the problem and what ReguPilot changes
-- **How It's Built**: architecture, RAG pipeline and safety measures
+- **How It's Built**: animated architecture, event flow, RAG pipeline, safety measures, tech stack and design diagrams
 - **Built By**: the project team
+- **QR Code**: a large QR code to open this showcase on a phone
 
 If nobody touches the page for 75 seconds, it starts an auto tour of the views. Any touch stops it.
 
